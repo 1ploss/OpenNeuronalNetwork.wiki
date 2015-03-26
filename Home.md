@@ -1,4 +1,4 @@
-Willkommen im OpenNeuronalNetwork Wiki!
+# Willkommen im OpenNeuronalNetwork Wiki!   
 Dieses Projekt soll einerseits Wissen über neuronale Netzwerke zusammenfassen und andererseits eine künstliches neuronales Netz implementieren.  
 Dieses soll möglichst gut in seinen Eigenschaften anpassbar ist, sowie in seinem Zustand beobachtbar.  
 Damit soll es möglich sein, verschiedene Abstraktionen eines natürlichen Netzes auszuprobieren und zu erforschen, welches Verhalten sich ergibt.
